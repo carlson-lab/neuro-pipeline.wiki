@@ -1,13 +1,13 @@
 # dCSFA NMF
 
-##Supporting paper
+## Supporting paper
 -[Supervised Autoencoders Learn Robust Joint Factor Models of Neural Activity](https://deepai.org/publication/supervised-autoencoders-learn-robust-joint-factor-models-of-neural-activity)
 
-##Relevant Code Files
+## Relevant Code Files
 - encodedSupervision/
 
-##Description of method
+## Description of method
 
-##Relevant Member Variables
+## Relevant Member Variables
 
-##Demo code snippet
+## Demo code snippet
