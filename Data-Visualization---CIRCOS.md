@@ -3,6 +3,7 @@
 ## Official Documentation Location
 - http://circos.ca/
 
+
 ## Installation Guide
 
 ### Linux
@@ -20,3 +21,19 @@
 ### Windows
 
 1. Download and install Windows Subsystem for Linux and follow the linux tutorial :)
+
+
+## Generating Circos Data Files
+
+1. Navigate to the _circos_scripts_ folder in a local copy of this repository
+2. Save the following two '.mat' files to that folder:
+    - _AreaNames.mat_: contains a single variable **AreaNames** that is a vector of strings, with each string being the name of a brain region you want to plot.
+    - _NormalizedCrossSpectra.mat_: contains two variables, **UKUnorm** and **s**. **UKUnorm** is a CxCxF array, where C is the number of areas to plot and F iterates over the frequencies in the plot. The values along the diagonals of the CxC slices of **UKUnorm** should represent the signal within each region and the off-diagonals should represent synchronization of signals between regions. The exact details of how these values are calculated may differ from model to model.
+3. Open MATLAB in the _circos_scripts_ folder and run the following command to create data files that the Circos program can use: `CreateCircos([f_low, f_high], thresh)`. Where `f_low` and `f_high` are the lowest and highest frequencies, respectively, that you want included in the plot, and `thresh` is the threshold value that elements of **UKUnorm** must be larger than in order to be included in the plot.
+    - Aim for about 5% or less of features in the UKUnorm array to be included
+    - You can plot a histogram of the UKUnorm values using `histogram(UKUnorm(:))` to see if there is a cluster of features with high **UKUnorm** values. If so, you might want to set the threshold to plot only that cluster.
+
+## Making the plot
+1. Open the terminal and navigate to the circos_scripts folder
+2. Run `circos`
+
