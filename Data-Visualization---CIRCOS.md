@@ -36,4 +36,6 @@
 ## Making the plot
 1. Open the terminal and navigate to the circos_scripts folder
 2. Run `circos`
+    - '{/path/to/circos/, or just type circos} -conf {path to your config file}
+    - Note that the config file written by Kaf is in the lab Circos repo and is named circos.conf. This circos.conf is different than the circos.conf file found in the circos directory that is downloaded from circos.ca
 
