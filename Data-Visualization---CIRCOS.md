@@ -20,7 +20,7 @@
 
 ### Windows
 
-1. Download and install Windows Subsystem for Linux and follow the linux tutorial :)
+1. Download and install [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) and follow the linux tutorial :)
 
 
 ## Generating Circos Data Files
