@@ -6,5 +6,3 @@
 ## Details of MATLAB implementation of dCSFA
 See the public [CSFA repository](https://github.com/neil-gallagher/CSFA) for documentation and demos.
 Give Neil feedback regarding how that documentation could be improved.
-
-## Details of Tensorflow implementation of dCSFA
