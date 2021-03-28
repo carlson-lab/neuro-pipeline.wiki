@@ -3,7 +3,7 @@
 ## Relevant Code Files
 - data_tools.py
 
-## Outline of available functions, input / output, maybe snippets of demo code
+## Outline of available functions, inputs / outputs, and snippets of demo code
 
 LIST OF FUNCTIONS
 - load_data: Loads and extracts data
